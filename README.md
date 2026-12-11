@@ -12,11 +12,12 @@
 | [Кадровый бот: учёт трафика и подбор вакансий](cases/01-hr-bot-utm.md)        | Считает, какой партнёр сколько привёл кандидатов, и подбирает им вакансии                                         | Python, REST API, таблицы, вебхуки          |
 | [Парсер организаций и ИИ-оценка мест размещения](cases/02-places-parser.md)   | По запросу собирает организации города и оценивает, подходят ли они для размещения объектов                       | Python, парсинг карт, LLM                   |
 | [Локальная ИИ-лаборатория: бот вместо колл-центра](cases/03-ai-lab-docker.md) | Цепочки в n8n и Flowise в Docker: текстовые и голосовые обращения                                                 | Docker Compose, n8n, Flowise, ngrok, GitHub |
-| [Приём заказов: n8n и Supabase](cases/05-sql-n8n.md)                          | Заказ по webhook записывается в PostgreSQL, в ответ приходят последние заказы с суммами (демо на тестовых данных) | n8n, Docker, Supabase, PostgreSQL, SQL      |
+| [Приём заказов: n8n и Supabase](cases/05-sql-n8n.md)                          | Заказ по webhook записывается в PostgreSQL, в ответ приходят последние заказы с суммами (демо на тестовых данных) | n8n, Docker, Supabase, PostgreSQL, SQL    
+|| [Пульт управления службами Windows: режимы, проверка сайтов, обновление](cases/06-windows-control-panel.md) | Кнопки режимов, проверка сайтов, обновление внешней программы со сверкой контрольной суммы | Python, tkinter, threading, urllib, hashlib |
 
 ## Стек
 
-Python (pandas, openpyxl, pytest) · OpenAI API, Anthropic API · n8n, Flowise, Ollama · Docker, Docker Compose · ngrok · Git, GitHub (ветки, Pull Request) · парсинг, вебхуки, REST API · SQL, PostgreSQL (Supabase)
+Python (pandas, openpyxl, pytest, tkinter, threading) · OpenAI API, Anthropic API · n8n, Flowise, Ollama · Docker, Docker Compose · ngrok · Git, GitHub (ветки, Pull Request) · парсинг, вебхуки, REST API · SQL, PostgreSQL (Supabase) · Windows (службы, процессы), PowerShell
 
 ## Как я работаю с ключами и данными
 
